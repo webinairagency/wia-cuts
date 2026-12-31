@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIA Cuts — Video Editing Studio</title>
+<meta name="description" content="Music-free video editing for creators and brands. Explore WIA Cuts’ short-form edits, podcasts, video essays and motion design.">
+<meta name="theme-color" content="#060a0f">
+<meta property="og:title" content="WIA Cuts — Every frame has a purpose.">
+<meta property="og:description" content="Watch the studio showreel and explore our editors’ work.">
+<meta property="og:image" content="https://wia-cuts.vercel.app/orbit.webp">
+<link rel="icon" href="cloud.png">
+<link rel="preload" as="image" href="orbit.webp">
+<link rel="preload" as="image" href="lunar-sky.webp">
+<link rel="preload" as="font" href="bold.woff" type="font/woff" crossorigin>
+<link rel="preload" as="font" href="italic.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="clouds.css?v=3">
+<link rel="stylesheet" href="motion.css?v=2">
+<link rel="stylesheet" href="depth.css?v=1">
+<script>if(!location.hash && matchMedia("(prefers-reduced-motion: no-preference)").matches && performance.getEntriesByType("navigation")[0]?.type!=="back_forward") document.documentElement.classList.add("opening")</script>
+<script defer src="site.js?v=6"></script>
+<script defer src="clouds.js?v=3"></script>
+<script defer src="motion.js?v=2"></script>
+<script defer src="questions.js?v=1"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 4.1a2 2 0 0 1 3.06-1.68l12.5 7.9a2 2 0 0 1 0 3.36l-12.5 7.9A2 2 0 0 1 5 19.9Z" fill="currentColor"/></symbol>
+<symbol id="instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/></g><circle cx="17.6" cy="6.6" r="1.26" fill="currentColor"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-12.7 8.2L3 21l1.4-5a9 9 0 1 1 16.6-4.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"/><path d="M8 12h.01M12 12h.01M16 12h.01" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/></symbol>
+</svg>
+<div id="opener" hidden>
+  <div class="open-sky" aria-hidden="true">
+    <svg viewBox="-490 -280 980 560" class="arc" fill="none">
+      <g transform="rotate(-17)" stroke="#83d8ff">
+        <ellipse rx="458" ry="165" stroke-opacity=".18" pathLength="1" class="path"/>
+        <ellipse rx="444" ry="153" stroke-opacity=".52" stroke-dasharray="1 13" stroke-width="1.6"/>
+        <ellipse rx="475" ry="175" stroke-opacity=".14"/>
+        <ellipse rx="458" ry="165" stroke-width="2" pathLength="1" stroke-dasharray=".06 .94" class="dash"/>
+      </g>
+    </svg>
+  </div>
+  <div class="signature" aria-hidden="true">
+    <svg class="opening-cloud" viewBox="0 0 220 162" fill="none">
+      <defs>
+        <linearGradient id="cloudLight" x2=".32" y2="1"><stop stop-color="#9ce7ff"/><stop offset=".49" stop-color="#51b8ed"/><stop offset="1" stop-color="#33a9e6"/></linearGradient>
+        <linearGradient id="pointer" x2=".5" y2="1"><stop stop-color="#0883c5"/><stop offset="1" stop-color="#0062a3"/></linearGradient>
+        <path id="shape" d="M51 148a49.3 49.3 0 1 1 0-98.6a59.5 59.5 0 0 1 117 0a49.3 49.3 0 1 1 0 98.6Z"/>
+        <mask id="clickNotch"><rect width="220" height="162" fill="white"/><path fill="black" d="M87 111V66q1-6 7-3l36 22q5 4 0 7l-8 4 32 52h-51l-6-38-5 4q-5 2-5-3"/></mask>
+      </defs>
+      <use href="#shape" stroke="#99deff" stroke-width="2" pathLength="1" class="trace"/>
+      <use href="#shape" fill="url(#cloudLight)" mask="url(#clickNotch)" class="shine"/>
+      <circle class="tap-wave" cx="103" cy="91" r="27" stroke="#d4f6ff" stroke-width="2"/>
+      <path class="arrowhead" fill="url(#pointer)" stroke="white" stroke-width="3" stroke-linejoin="round" d="m99 95q-1-8 6-5l45 27q6 5-1 8l-10 3 12 20q3 5-1 8l-6 4q-4 2-7-3l-15-21-8 10q-5 5-7-2Z"/>
+    </svg>
+    <span class="brand-type"><span style="--n:0">W</span><span style="--n:1">I</span><span style="--n:2">A</span><span style="--n:3">C</span><span style="--n:4">U</span><span style="--n:5">T</span><span style="--n:6">S</span></span>
+  </div>
+  <button type="button" id="skip-intro">Skip intro</button>
+</div>
+<script>if(document.documentElement.classList.contains("opening"))document.getElementById("opener").hidden=false</script>
+<a class="skip" href="#work">Skip to work</a>
+<main>
+<section class="hero" id="home" aria-label="WIA Cuts">
+<div class="scene" aria-hidden="true">
+  <svg class="symbols" width="0" height="0" xmlns="http://www.w3.org/2000/svg"><defs>
+    <clipPath id="suit" clipPathUnits="objectBoundingBox">
+      <path transform="scale(0.00051493306 0.00123609394)" clip-rule="evenodd" d="M1271 809 L1287 773 1285 760 1291 748 1287 727 1292 676 1299 651 1296 643 1302 612 1292 609 1286 597 Q1260 591 1257 551 L1251 548 1255 534 1263 525 1255 518 1257 473 1245 471 1245 439 1257 437 1257 338 Q1259 317 1291 315 L1291 307 1298 300 1321 296 1330 303 1340 303 Q1343 291 1357 292 L1355 281 1350 265 1347 263 1347 244 1351 240 C1354 204 1388 177 1431 185 L1439 184 1461 193 1464 198 Q1492 215 1496 254 Q1499 282 1479 307 L1482 311 1480 314 1491 328 1502 341 Q1525 363 1524 404 L1523 414 1526 431 1526 437 1531 451 1530 472 1538 482 1539 495 1546 511 1548 525 1554 544 1551 562 1557 568 1563 593 1557 602 1558 615 1566 646 1563 662 1560 676 1551 687 1530 697 1518 690 1519 713 1518 746 1512 771 1514 809 Z M1504 606 L1515 621 1516 657 1522 665 1530 662 1533 671 1518 681Z M1269 541 L1274 558 1277 570 1270 559Z"/>
+    </clipPath>
+  </defs></svg>
+  <div class="orbit-plane"><div class="moon"></div></div>
+  <div class="stars"></div>
+  <div class="orbit-plane"><div class="astronaut"><div class="suit"></div></div></div>
+</div>
+<header class="wrap">
+<a href="#home" class="logo" aria-label="WIA Cuts home"><img src="cloud.png" width="48" height="36" alt="">WIA CUTS</a>
+<nav id="nav" aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="social menu-social" href="https://www.instagram.com/wia.cuts/" target="_blank" rel="noopener noreferrer" aria-label="Open WIA Cuts on Instagram, @wia.cuts, in a new tab"><svg aria-hidden="true"><use href="#instagram"/></svg>@wia.cuts</a></nav>
+<button class="talk pill" data-talk><svg aria-hidden="true"><use href="#chat"/></svg>Let’s talk</button>
+<button class="round menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<div class="wrap intro">
+<div class="eyebrow">Music-free video editing</div>
+<h1><span>Every frame</span><br><em>has a purpose.</em></h1>
+<p>We turn raw footage into compelling videos that capture attention.</p>
+<div class="intro-actions"><button class="pill show" data-id="reel"><svg aria-hidden="true"><use href="#play"/></svg>Play showreel<span>00:20</span></button><a class="social hero-social" href="https://www.instagram.com/wia.cuts/" target="_blank" rel="noopener noreferrer" aria-label="Open WIA Cuts on Instagram, @wia.cuts, in a new tab"><svg aria-hidden="true"><use href="#instagram"/></svg><span>@wia.cuts</span></a></div>
+</div>
+<div class="ruler" aria-hidden="true"><i></i></div>
+</section>
+<section id="work" class="wrap">
+<div class="work-heading">
+<h2>Selected work<span>.</span></h2>
+<div class="filters" role="group" aria-label="Filter portfolio">
+<button aria-pressed="true" data-kind="all">All</button>
+<button aria-pressed="false" data-kind="short">Short form</button>
+<button aria-pressed="false" data-kind="podcast">Podcasts</button>
+<button aria-pressed="false" data-kind="motion">Motion design</button>
+</div>
+</div>
+<div class="projects"></div>
+<div id="count" role="status" class="sr"></div>
+</section>
+<section id="services" aria-labelledby="style-title">
+  <div class="cloud-stage">
+    <div class="atmosphere" aria-hidden="true">
+      <div class="daylight"></div>
+      <div class="cloud-bank cloud-far"></div>
+      <div class="cloud-bank cloud-near"></div>
+      <div class="haze"></div>
+    </div>
+    <div class="comparison">
+      <div class="comparison-mark">
+        <img src="cloud.png" width="58" height="43" alt="">
+        <h2 id="style-title">One scene, two edits</h2>
+      </div>
+      <div class="tier-names">
+        <h3>Standard</h3>
+        <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20 0C22 16 24 18 40 20C24 22 22 24 20 40C18 24 16 22 0 20C16 18 18 16 20 0Z"/></svg>
+        <h3><em>Premium</em></h3>
+      </div>
+      <div class="twins">
+        <button type="button" class="sample" data-cut="standard" aria-label="Watch the Standard edit with sound">
+          <video muted playsinline preload="none" aria-hidden="true" disablepictureinpicture poster="standard.webp"></video>
+          <span class="listen" aria-hidden="true"><svg><use href="#volume"/></svg><span>Play with sound</span></span>
+        </button>
+        <button type="button" class="sample" data-cut="premium" aria-label="Watch the Premium edit with sound">
+          <video muted playsinline preload="none" aria-hidden="true" disablepictureinpicture poster="premium.webp"></video>
+          <span class="listen" aria-hidden="true"><svg><use href="#volume"/></svg><span>Play with sound</span></span>
+        </button>
+        <div class="pair-clock" aria-hidden="true"></div>
+      </div>
+      <div class="style-content" id="features">
+        <div class="feature-pair" data-look="pacing">
+          <div class="feature"><h4>Clean cuts</h4><p>Longer shots give each line room to breathe.</p></div>
+          <div class="feature"><h4>Story-led pacing</h4><p>A fast opening cut leads into a wide reveal.</p></div>
+        </div>
+        <div class="feature-pair" data-look="captions">
+          <div class="feature"><h4>Clear captions</h4><p>Subtitles follow the voice at the foot of the frame.</p></div>
+          <div class="feature"><h4>Animated type</h4><p>Key words move into place as you hear them.</p></div>
+        </div>
+        <div class="feature-pair" data-look="graphics">
+          <div class="feature"><h4>Simple titles</h4><p>A consistent type style keeps the focus on the scene.</p></div>
+          <div class="feature"><h4>Motion graphics</h4><p>Orbit lines and framing marks trace the pullback.</p></div>
+        </div>
+        <div class="feature-pair" data-look="colour">
+          <div class="feature"><h4>Colour correction</h4><p>Balanced light keeps the planet’s blues natural.</p></div>
+          <div class="feature"><h4>Cinematic colour</h4><p>Warm sunlight contrasts with cool shadows.</p></div>
+        </div>
+        <div class="feature-pair" data-look="sound">
+          <div class="feature"><h4>Clean dialogue</h4><p>The voice carries the scene on its own.</p></div>
+          <div class="feature"><h4>Sound design</h4><p>A rush of air and shutter clicks accent the cuts.</p></div>
+        </div>
+        <div class="summary-pair is-current">
+          <div class="compare-row"><span>Clean cuts</span><span>Story-led pacing</span></div>
+          <div class="compare-row"><span>Short-form captions</span><span>Animated type</span></div>
+          <div class="compare-row"><span>Brand assets</span><span>Motion graphics</span></div>
+          <div class="compare-row"><span>Colour correction</span><span>Cinematic colour</span></div>
+          <div class="compare-row"><span>Clean dialogue</span><span>Creative sound design</span></div>
+          <p>Both include music-free editing, one revision round and one final MP4.</p>
+        </div>
+      </div>
+      <p class="sr" id="preview-note" role="status"></p>
+      <div class="style-controls">
+        <div class="feature-index" role="group" aria-label="Compare editing features">
+          <button aria-controls="features">Pacing</button>
+          <button aria-controls="features" aria-label="Captions"><span>Captions</span><b>Text</b></button>
+          <button aria-controls="features" aria-label="Graphics"><span>Graphics</span><b>Visuals</b></button>
+          <button aria-controls="features">Colour</button>
+          <button aria-controls="features">Sound</button>
+          <button aria-controls="features" aria-label="Compare all features"><span>Compare all</span><b>All</b></button>
+        </div>
+        <div class="compare-exit">
+          <button type="button" id="sync-play" hidden><svg aria-hidden="true"><use href="#play"/></svg><span>Play both</span></button><span class="scroll-tip"><i aria-hidden="true"></i>Scroll to compare</span>
+          <a href="#examples">View examples</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap split" id="examples" aria-labelledby="services-title">
+<div class="service-lead">
+<div class="eyebrow">Our services</div>
+<h2 id="services-title">Music-free <br><em>storytelling.</em></h2>
+<p>From podcast highlights to product films, we use speech, motion and sound effects to tell your story.</p>
+<button class="sequence" data-id="reel" aria-label="Play the 20-second showreel">
+<span class="tracks" aria-hidden="true"><img src="sequence.webp" loading="lazy" width="1508" height="188" alt=""><img src="waveform.png" loading="lazy" width="1508" height="108" alt=""><i></i></span>
+<span class="watch"><svg aria-hidden="true"><use href="#play"/></svg>Play showreel<time datetime="PT20S">00:20</time></span>
+</button>
+</div>
+<div class="chapters">
+<article>
+<span class="category">Reels, Shorts &amp; ads</span>
+<h3>Hook viewers in seconds.</h3>
+<p>We open with your strongest moment and time each cut and caption to keep viewers watching.</p>
+<button data-id="typography" aria-label="Play the short-form example"><svg aria-hidden="true"><use href="#play"/></svg></button>
+</article>
+<article>
+<span class="category">Motion graphics</span>
+<h3>Make complex ideas clear.</h3>
+<p>We use motion graphics to turn complex data and product features into visuals your audience can follow.</p>
+<button data-id="essentials" aria-label="Play the motion graphics example"><svg aria-hidden="true"><use href="#play"/></svg></button>
+</article>
+<article>
+<span class="category">Podcasts &amp; YouTube</span>
+<h3>Keep the focus on your voice.</h3>
+<p>We clean up dialogue and trim distractions while keeping the natural rhythm of your conversation.</p>
+<button data-id="coffee" aria-label="Play the podcast example"><svg aria-hidden="true"><use href="#play"/></svg></button>
+</article>
+<article>
+<span class="category">Content repurposing</span>
+<h3>Publish more from one shoot.</h3>
+<p>We transform long-form content into engaging short clips so you can post consistently without filming again.</p>
+<button data-id="history" aria-label="Play the short documentary example"><svg aria-hidden="true"><use href="#play"/></svg></button>
+</article>
+</div>
+</section>
+<section class="process" id="process">
+<div class="wrap">
+<div class="eyebrow">Process</div><h2>From footage to final cut<span>.</span></h2>
+<div class="steps">
+<article><span>01</span><h3>Know the cost upfront</h3><p>Tell us who’s watching, where you’ll post and how many videos you need. We’ll agree on a price and delivery date.</p></article>
+<article><span>02</span><h3>Shape the first cut</h3><p>We match you with an editor and send a preview. Collect your team’s feedback in one set of timestamped notes.</p></article>
+<article><span>03</span><h3>Post on every platform</h3><p>We apply the agreed changes and deliver the finished videos in the formats you chose for each platform.</p></article>
+</div></div></section>
+<section id="faq" aria-labelledby="faq-title">
+  <div class="faq-stage">
+    <div class="horizon" aria-hidden="true"></div>
+    <div class="wrap faq-inner">
+      <div class="faq-top">
+        <h2 class="eyebrow" id="faq-title"><span>Frequently asked questions</span><span aria-hidden="true">FAQ</span></h2>
+        <button class="faq-all" type="button" aria-haspopup="dialog" aria-controls="question-list" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2"/></svg>
+          All questions
+        </button>
+      </div>
+      <div class="faq-pairs" aria-live="polite" aria-atomic="true" hidden></div>
+      <div class="faq-controls" hidden>
+        <div class="faq-count" aria-hidden="true"><b>01</b><span>/</span><span class="faq-total">07</span></div>
+        <div class="faq-track" aria-hidden="true"></div>
+        <div class="faq-navigation">
+          <button type="button" class="faq-prev" aria-label="Previous question">Previous</button>
+          <button type="button" class="faq-next" aria-label="Next question">Next</button>
+        </div>
+      </div>
+      <div class="faq-source">
+        <details open>
+          <summary>What is <em>halal content?</em></summary>
+          <p>Halal means permissible in Islam. At WIA Cuts, we review what your video promotes, what viewers see and what they hear. We edit music-free videos and decline projects that promote alcohol or gambling.</p>
+        </details>
+        <details>
+          <summary>Does it have to be <em>religious?</em></summary>
+          <p>No. A cooking tutorial, a product demo or a podcast can all fit our guidelines. If you’re unsure, send a short description or script. We’ll check it before you upload your footage.</p>
+        </details>
+        <details>
+          <summary>How does it sound <em>without music?</em></summary>
+          <p>We use voice, pauses, ambient sound and effects to set the rhythm. Both demo cuts use the same AI narration and animation. Portfolio clips keep the editors’ original audio.</p>
+        </details>
+        <details>
+          <summary>How much does <em>an edit cost?</em></summary>
+          <p>We quote per video. Tell us how many you need, how much footage you have, the target length and the style. We’ll confirm the total for the batch before we start.</p>
+        </details>
+        <details>
+          <summary>What’s included <em>in Premium?</em></summary>
+          <p>Premium adds animated captions, motion graphics and colour work to Standard. We agree on B-roll and sound design in your brief. Advanced animation, extensive B-roll sourcing and complex sound design cost extra.</p>
+        </details>
+        <details>
+          <summary>How many revisions <em>do I get?</em></summary>
+          <p>One round is included. Gather your team’s feedback in a single list with timestamps. We’ll quote separately for more rounds, new versions or changes to the brief.</p>
+        </details>
+        <details>
+          <summary>Can you meet <em>a tight deadline?</em></summary>
+          <p>Send us your deadline, time zone and the number of videos. We’ll check editor availability and confirm the delivery date and any rush fee before you commit.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="footer-grid"><div><h2>Let’s make <em>the cut.</em></h2>
+<div class="reach"><button class="pill" data-talk><svg aria-hidden="true"><use href="#chat"/></svg>Start a project</button>
+<a href="mailto:webinair.agency@gmail.com">webinair.agency@gmail.com</a></div>
+</div>
+<a class="ig-profile" href="https://www.instagram.com/wia.cuts/" target="_blank" rel="noopener noreferrer" aria-label="View @wia.cuts on Instagram in a new tab">
+<span class="film-stack" aria-hidden="true"><img alt="" loading="lazy" src="time.webp"><img alt="" loading="lazy" src="coffee.webp"><img alt="" loading="lazy" src="typography.webp"></span>
+<span class="ig-caption"><svg aria-hidden="true"><use href="#instagram"/></svg><span>@wia.cuts</span><b>View profile</b></span>
+</a></div>
+<div class="base"><a class="logo" href="#home" aria-label="WIA Cuts home"><img src="cloud.png" width="48" height="36" alt="">WIA CUTS</a>
+<a href="https://wa.me/916380604946" target="_blank" rel="noopener noreferrer">+91 63806 04946</a><a href="#home">Back to top</a></div>
+</div>
+</footer>
+<dialog id="question-list" aria-labelledby="all-title">
+<div class="dialog-heading"><h3 id="all-title">All questions</h3><button aria-label="Close all questions" class="round dismiss"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+</dialog>
+<dialog class="player" aria-labelledby="videoTitle">
+<div class="dialog-heading"><div><h3 id="videoTitle"></h3><p id="credit"></p></div><button aria-label="Close video" class="round dismiss"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+<div class="cut-switch" role="group" aria-label="Change edit at the same moment" hidden><button data-version="standard">Standard</button><button data-version="premium">Premium</button></div>
+<div class="film-slot"><video playsinline controls preload="none" aria-describedby="description"></video><canvas hidden id="hold-frame" aria-hidden="true"></canvas></div>
+<div class="video-details"><p id="description"></p><button type="button" id="sound" aria-label="Mute sound">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="cross" d="m16 9 6 6m-6 0 6-6"/></svg><span>Mute</span></button></div>
+<p role="alert" class="error" hidden>This preview couldn’t load. Check your connection and reopen the video.</p>
+</dialog>
+<dialog class="contact" aria-labelledby="enquiry">
+<div class="dialog-heading"><h2 id="enquiry">Start a project<span>.</span></h2><button aria-label="Close enquiry" class="round dismiss"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+<form>
+<div class="pair">
+<label>Video type<select name="type"><option>Reels &amp; Shorts</option><option>Podcast</option><option>Long-form video</option><option>Motion design</option><option>Brand commercial</option><option>Content repurposing</option><option>Other</option></select></label>
+<label>Quantity<input name="quantity" type="number" min="1" step="1" required value="1" inputmode="numeric"></label>
+</div>
+<label>Project brief<textarea rows="4" maxlength="800" placeholder="What are you making? Include a target length, reference link or deadline if you have one." name="brief"></textarea></label>
+<small>Review your draft in WhatsApp or your email app before sending it.</small>
+<button class="pill" type="submit" value="chat">Continue to WhatsApp</button>
+<button class="pill secondary" type="submit" value="mail">Open email draft</button>
+<a class="email" href="mailto:webinair.agency@gmail.com">webinair.agency@gmail.com</a>
+<a class="social contact-social" href="https://www.instagram.com/wia.cuts/" target="_blank" rel="noopener noreferrer" aria-label="Open WIA Cuts on Instagram, @wia.cuts, in a new tab"><svg aria-hidden="true"><use href="#instagram"/></svg>@wia.cuts on Instagram</a></form>
+</dialog>
+</body>
+</html>

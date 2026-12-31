@@ -1,0 +1,116 @@
+/* Both planes use the coordinates of the original hero photograph. */
+.orbit-plane{display:none}
+@supports (width:1cqh) and (clip-path:url(#suit)){
+  .scene{container-type:size;background:var(--ink);pointer-events:none}
+  .scene:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#020b1647,transparent 25%,transparent 62%,#060a0f38 75%,var(--ink)),linear-gradient(90deg,#020b1678,#020b1630 43%,transparent 73%)}
+  .orbit-plane{display:block;position:absolute;aspect-ratio:1942/809;width:max(100cqw,240.05cqh);left:62%;top:50%;transform:translate(-62%,-50%)}
+  .moon,.astronaut,.suit{position:absolute;inset:0;transform-origin:72% 52%}
+  .moon{background:url(lunar-sky.webp) center/100% 100%;transform:scale(1.018)}
+  .suit{background:url(orbit.webp) center/100% 100%;clip-path:url(#suit)}
+  @media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+    .moon,.astronaut{transition:translate .72s cubic-bezier(.19,.76,.26,1)}
+  }
+  @media(max-width:1050px){.orbit-plane{left:64%;transform:translate(-64%,-50%)}}
+  @media(max-width:700px){
+    .scene:after{background:linear-gradient(180deg,#020d1fb3,transparent 19%,transparent 27%,#05101aaf 47%,var(--ink) 80%)}
+    .orbit-plane{width:192.04cqh;left:81%;top:0;transform:translateX(-81%)}
+    .orbit-plane:has(.moon){left:96%;transform:translateX(-96%)}
+  }
+}
+@font-face{font-family:Fraunces;src:url(Fraunces_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:Fraunces;src:url(Fraunces_400Regular_Italic.woff) format("woff");font-style:italic;font-display:swap}
+@font-face{font-family:Manrope;src:url(Manrope_400Regular.woff) format("woff");font-display:swap}
+
+/* The original details elements double as a compact index and the no-motion view. */
+.faq-stage{position:relative;isolation:isolate;overflow:clip}
+.horizon{position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--ink),transparent 26%,transparent 85%,var(--ink)),url(horizon.webp) 50% bottom/100% auto no-repeat,#010308;pointer-events:none}
+.faq-inner{padding-block:clamp(54px,8vw,140px)}
+.faq-top,.faq-controls,.faq-navigation,.faq-all,.faq-count{display:flex;align-items:center}
+.faq-top{justify-content:space-between;gap:15px}
+#faq-title span{color:#92daff}
+#faq-title span:last-child{display:none}
+.faq-all{gap:10px;font-weight:700;font-size:15px;min-height:44px}
+.faq-all svg{width:18px;color:var(--sky)}
+.faq-all:hover{color:var(--sky)}
+.faq-source{margin-top:36px}
+.faq-source summary{display:block;position:relative;padding-right:38px}
+.faq-source summary:after{position:absolute;right:4px;top:calc(50% - 13px)}
+.faq-source summary em{font:inherit;color:inherit;letter-spacing:inherit}
+.faq-source p{color:#dce6f1;font-family:Manrope,DM,sans-serif;max-width:72ch}
+#faq:not(.in-orbit) .horizon{opacity:.22}
+#question-list{width:min(100% - 32px,760px);overscroll-behavior:contain}
+#question-list .dialog-heading{position:sticky;top:0;z-index:1;border-bottom:1px solid var(--rule);background:#0d151f}
+#question-list .faq-source{padding:0 24px 6px;margin:0}
+#question-list summary{font-size:clamp(17px,1.5vw,22px);padding-block:21px;scroll-margin-top:88px}
+#question-list p{font-size:16px}
+#question-list .dialog-heading h3{font:400 30px/1.1 Fraunces,Georgia,serif}
+.in-orbit{height:calc(100svh + var(--distance));overflow-anchor:none}
+.in-orbit .faq-stage{position:sticky;top:0;height:100svh}
+.in-orbit .horizon{background-size:100% 100%,max(100%,150svh) 100%;background-position:50% bottom,62% bottom;transform-origin:50% 80%}
+.in-orbit .faq-stage:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 79%,#02091491 90%,#060a0f 100%);pointer-events:none}
+.in-orbit .horizon{z-index:-2}
+.in-orbit .faq-inner{height:100%;padding-block:clamp(28px,9svh,112px) 7svh;display:grid;grid-template-rows:auto 1fr auto}
+.faq-pairs{display:grid;min-width:0;padding-bottom:8svh;align-content:center}
+.faq-pair{display:grid;grid-area:1/1;grid-template-columns:46% 43%;justify-content:space-between;align-items:center;min-width:0;position:relative;opacity:0;visibility:hidden;transition:opacity .14s ease-out,visibility 0s .14s}
+.faq-pair h3{font:400 clamp(46px,5.05vw,86px)/1.07 Fraunces,Georgia,serif;letter-spacing:-.052em;text-wrap:balance;hanging-punctuation:first last}
+.faq-pair h3 em{display:block;font:italic 400 1em/1.07 Fraunces,Georgia,serif;letter-spacing:-.058em;color:#91d8ff}
+.faq-pair p{font:400 clamp(19px,1.66vw,28px)/1.59 Manrope,DM,sans-serif;letter-spacing:-.017em;color:#e4effb;max-width:40ch;text-wrap:pretty;hanging-punctuation:first last}
+.faq-pair.is-current{opacity:1;visibility:visible;transition:none}
+@keyframes question-enter{
+  from{opacity:0;transform:translate3d(-12%,0,0)}
+  to{opacity:1;transform:none}
+}
+@keyframes answer-enter{
+  from{opacity:0;transform:translate3d(12%,0,0)}
+  to{opacity:1;transform:none}
+}
+@media(prefers-reduced-motion:no-preference){
+  .faq-pair:is(.is-current,.departing) h3{animation:question-enter .63s .14s cubic-bezier(.19,.78,.25,1) backwards}
+  .faq-pair:is(.is-current,.departing) p{animation:answer-enter .68s .33s cubic-bezier(.19,.78,.25,1) backwards}
+  .faq-track i{transition:background-color .38s,box-shadow .38s}
+  .faq-all,.faq-navigation button{transition:background-color .24s,color .24s,border-color .24s}
+}
+.faq-controls{gap:clamp(18px,3vw,48px)}
+.faq-count{font:16px Mono,monospace;font-variant-numeric:slashed-zero tabular-nums;gap:12px;color:#c4d4df}
+.faq-count b{color:#a7e3ff;font-weight:400}
+.faq-track{display:flex;gap:7px;flex:1}
+.faq-track i{display:block;height:2px;flex:1;border-radius:1px;background:#bfdaff4d}
+.faq-track i.lit{background:#86d4ff;box-shadow:0 0 11px #52bfff6b}
+.faq-navigation{gap:10px}
+.faq-navigation button{border:1px solid #badfff73;border-radius:30px;min-height:46px;padding:0 23px;font-weight:700;font-size:15px;background:#040c17b3}
+.faq-navigation button[aria-disabled=true]{border-color:#badfff42;color:#a0b3c5;cursor:default}
+.faq-navigation .faq-next[aria-disabled=false]{background:#a3dfff;color:#051825;border-color:transparent}
+.faq-navigation button[aria-disabled=false]:is(:hover,:focus-visible){background:#def4ff;color:#051825}
+@media(max-width:780px){
+  .faq-pair{grid-template-columns:100%;grid-template-rows:auto 1fr;align-content:center;align-items:start;gap:clamp(20px,3.7svh,38px)}
+  .faq-pair h3{font-size:clamp(36px,min(9.8vw,7.3svh),66px)}
+  .faq-pair p{font-size:clamp(17px,min(4.65vw,2.56svh),22px);line-height:1.55;max-width:42ch}
+  .faq-pairs{padding-bottom:8svh}
+  .in-orbit .faq-inner{padding-block:5svh 6svh}
+  .faq-controls{gap:20px}
+  .faq-count{font-size:14px;gap:7px}
+  .faq-navigation button{font-size:14px;padding:0 19px;min-height:44px}
+  .faq-track{gap:4px}
+  .in-orbit .horizon{background-size:100% 100%,170svh 89%;background-position:center bottom,65% bottom}
+}
+@media(max-width:580px){
+  #faq-title span:first-child{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  #faq-title span:last-child{display:block}
+  .faq-controls{justify-content:space-between;gap:10px}
+  .faq-track{gap:3px}
+  .faq-all{font-size:14px}
+  .faq-navigation{gap:7px}
+  .faq-navigation button{padding-inline:15px}
+  #question-list .faq-source{padding-inline:16px}
+}
+@media(max-width:390px){
+  .faq-track{display:none}
+  .faq-navigation button{padding-inline:13px}
+}
+@media(max-height:690px){
+  .in-orbit .faq-inner{padding-block:3svh 4svh}
+  .faq-pairs{padding-bottom:5svh}
+  .faq-pair p{line-height:1.44}
+  .in-orbit .faq-stage:before{background:linear-gradient(transparent 81%,#020914bf 91%,#060a0f 100%)}
+  .in-orbit .horizon{background-size:100% 100%,max(100%,165svh) 87%;background-position:50% bottom,65% bottom}
+}
